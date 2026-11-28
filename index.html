@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en" class="dark scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rahul Sherikar — Full-Stack Developer</title>
+    <meta
+      name="description"
+      content="Portfolio of Rahul Sherikar, a Full-Stack Developer specializing in MERN and MEAN stacks, React.js, Angular, Node.js, Express.js, MongoDB, and AI-powered web applications."
+    />
+    <meta
+      name="keywords"
+      content="Rahul Sherikar, Full-Stack Developer, MERN Stack, MEAN Stack, React.js, Angular, Node.js, MongoDB, TypeScript, JavaScript, Portfolio"
+    />
+    <meta name="author" content="Rahul Sherikar" />
+    <meta property="og:title" content="Rahul Sherikar — Full-Stack Developer" />
+    <meta
+      property="og:description"
+      content="Full-Stack Developer building responsive, scalable web applications with React.js, Angular, Node.js, MongoDB, and AI integration."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="theme-color" content="#0a0a0c" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('portfolio-theme');
+          var theme = saved === 'light' || saved === 'dark' ? saved : 'dark';
+          var root = document.documentElement;
+          root.classList.remove('light', 'dark');
+          root.classList.add(theme);
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-zinc-50 text-zinc-900 dark:bg-[#09090b] dark:text-zinc-100 antialiased selection:bg-indigo-500/30 selection:text-indigo-200">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
