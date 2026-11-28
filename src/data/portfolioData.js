@@ -103,12 +103,13 @@ export const skillCategories = [
   },
   {
     id: 'databases',
-    title: 'Databases',
+    title: 'Database, Cloud & Backend Services',
     iconName: 'Database',
     description: 'Document, relational, and real-time cloud data stores.',
     skills: [
       { name: 'MongoDB', badge: 'MG' },
       { name: 'MySQL', badge: 'SQL' },
+      { name: 'AWS', badge: 'AWS' },
       { name: 'Firebase', badge: 'FB' },
       { name: 'Firestore', badge: 'FS' },
     ],
